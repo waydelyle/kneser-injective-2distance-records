@@ -1,0 +1,72 @@
+{
+  "title": "Injective and 2-Distance Coloring Records on Kneser Graphs and Cycle Powers: Exact Values for K(10, 4) and K(13, 5) and New Upper Bounds for K(12, 5), K(13, 6), and C_5^4",
+  "upload_type": "dataset",
+  "version": "v1.0.0",
+  "license": "MIT",
+  "description": "Verified computational witnesses, exact packing lower-bound checks, an LRAT unsatisfiability certificate, and a clean-room Python verification suite for five surviving injective and 2-distance coloring records on Kneser graphs and 4-dimensional cycle powers: exact chi_i = chi_2 = 42 on K(10, 4), exact chi_i = chi_2 = 429 on K(13, 5), chi_2(C_5^4) <= 13, chi_2(K(12, 5)) <= 77, and provisional chi_2(K(13, 6)) <= 15. Also includes a prior-art confirmation witness for chi_2(K(11, 5)) <= 9 (explicitly withdrawn as a new record and credited to Brouwer 2010 and Brouwer and Etzion 2011), exact calibration baselines for K(9, 4), K(7, 3), and C_6^4, and full unread-paper and literature-scope disclosures.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "keywords": [
+    "Kneser graphs",
+    "injective coloring",
+    "2-distance coloring",
+    "graph square chromatic number",
+    "Lee graphs",
+    "cycle powers",
+    "constant-weight codes",
+    "SAT verification",
+    "LRAT proof"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3934/amc.2011.5.417",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.dam.2017.01.003",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.disc.2017.08.008",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s40840-016-0397-0",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s00373-025-02952-3",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.disc.2019.111630",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2409.08856",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2404.14839",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2512.22754",
+      "relation": "cites",
+      "scheme": "arxiv"
+    }
+  ]
+}
